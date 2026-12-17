@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Visual Builder Studio (formerly Oracle Developer Cloud Service)](https://oracle.com)**  
-
-  Cloud DevOps and application development platform providing Git repository hosting, automated CI/CD build/test pipelines, issue tracking, and direct deployment to Oracle Cloud Infrastructure.
-
-
-
-- **[GitHub Actions](https://github.com)**  
-
-  Cloud-native CI/CD and workflow automation platform tightly integrated with GitHub repositories, featuring matrix builds, reusable workflows, OIDC cloud authentication, and a vast marketplace of community actions.
-
-
-
-- **[GitLab CI/CD](https://gitlab.com)**  
-
-  Unified DevSecOps CI/CD engine built into GitLab offering Auto DevOps, dynamic child pipelines, built-in container registries, security scanning, and multi-cloud deployment environments.
-
-
-
-- **[CircleCI](https://circleci.com)**  
-
-  High-speed cloud CI/CD platform known for fine-grained caching, parallelism, Docker/machine executors, reusable configuration Orbs, and fast feedback loops.
-
-
-
-- **[Harness Continuous Delivery & Integration](https://harness.io)**  
-
-  AI-powered software delivery platform combining fast CI builds with automated canary/blue-green deployments, continuous verification, feature flags, and cloud cost governance.
-
-
-
-- **[Buildkite](https://buildkite.com)**  
-
-  Hybrid CI/CD platform pairing a managed SaaS orchestration control plane with fast, auto-scaling self-hosted build agents running inside your own private infrastructure.
-
-
-
-- **[Azure DevOps (Azure Pipelines)](https://microsoft.com)**  
-
-  Enterprise cloud DevOps suite providing multi-platform YAML CI/CD pipelines, hosted Linux/Windows/macOS agents, artifact feeds, and release gates.
-
-
-
-- **[Bitbucket Pipelines](https://bitbucket.org)**  
-
-  Integrated CI/CD service inside Bitbucket Cloud allowing teams to configure containerized build, test, and deployment pipelines directly via `bitbucket-pipelines.yml`.
-
-
-
-- **[Travis CI](https://travis-ci.com)**  
-
-  Cloud-hosted continuous integration service supporting automated builds and multi-runtime test matrices across GitHub, Bitbucket, and GitLab repositories.
-
-
-
-- **[TeamCity (JetBrains)](https://jetbrains.com)**  
-
-  Powerful commercial CI/CD server available on-premises and in the cloud featuring Kotlin DSL pipeline configurations, build chains, smart test retries, and deep IDE integration.
+| Product | Description | Starting Paid Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[GitHub Actions](https://github.com)** | Cloud-native CI/CD and workflow automation platform tightly integrated with GitHub repositories, featuring matrix builds, reusable workflows, OIDC cloud authentication, and a vast marketplace of community actions. | **$4/user/month** (Team plan) or pay-as-you-go overage at **$0.006/min** (Linux), **$0.010/min** (Windows), **$0.062/min** (macOS) | **Free forever:** Unlimited minutes for public repos; **2,000 CI/CD minutes/month** and **500 MB** Packages storage for private repos (self-hosted runners are free) | **~$331.83B** annual revenue (Microsoft FY26) |
+| **[Azure DevOps (Azure Pipelines)](https://microsoft.com)** | Enterprise cloud DevOps suite providing multi-platform YAML CI/CD pipelines, hosted Linux/Windows/macOS agents, artifact feeds, and release gates. | **$40/month** per extra Microsoft-hosted parallel job (unlimited minutes) or **$15/month** per extra self-hosted parallel job | **Free forever:** **1 Microsoft-hosted parallel job** with **1,800 minutes/month** (60-min max/job) + **1 self-hosted parallel job** with unlimited minutes | **~$331.83B** annual revenue (Microsoft FY26) |
+| **[Oracle Visual Builder Studio (formerly Oracle Developer Cloud Service)](https://oracle.com)** | Cloud DevOps and application development platform providing Git repository hosting, automated CI/CD build/test pipelines, issue tracking, and direct deployment to Oracle Cloud Infrastructure. | Included with OCI; separate OCI runtime/compute starts at standard OCI consumption rates (~$0.01–$0.03+/OCPU-hr) | **Free forever (OCI Always Free):** Up to **4,700 compute hours/month** for CI/CD build jobs and **20 GB** storage for Git repos, issues, and wikis | **~$67.36B** annual revenue (Oracle FY26) |
+| **[Bitbucket Pipelines](https://bitbucket.org)** | Integrated CI/CD service inside Bitbucket Cloud allowing teams to configure containerized build, test, and deployment pipelines directly via `bitbucket-pipelines.yml`. | **$3.65/user/month** (Standard plan, includes 2,500 build mins/mo; extra minutes $10 per 1,000 mins) | **Free forever:** Up to **5 users**, **50 build minutes/month**, 10 concurrent steps, 1 GB Git LFS storage, and 10 deployment environments | **~$6.57B** annual revenue (Atlassian FY26) |
+| **[GitLab CI/CD](https://gitlab.com)** | Unified DevSecOps CI/CD engine built into GitLab offering Auto DevOps, dynamic child pipelines, built-in container registries, security scanning, and multi-cloud deployment environments. | **$29/user/month** (Premium, billed annually; includes 10,000 compute mins/mo; extra $10 per 1,000 mins) | **Free forever:** **400 compute minutes/month** on GitLab-hosted runners, up to **5 users** per private namespace (unlimited minutes on self-hosted runners) | **~$955M** annual revenue (GitLab FY26) |
+| **[TeamCity (JetBrains)](https://jetbrains.com)** | Powerful commercial CI/CD server available on-premises and in the cloud featuring Kotlin DSL pipeline configurations, build chains, smart test retries, and deep IDE integration. | **$15/committer/month** billed annually (min. 3 committers = **$540/year** or ~$45/month; includes 8,000 build credits & 40 GB storage per committer) | **Free forever tier** with strict monthly caps on build credits, concurrent agents, and storage; **14-day free trial** with **12,000 build credits**, unlimited committers/parallel builds, and 120 GB storage | **~$650M–$700M+** annual revenue (JetBrains) |
+| **[Harness Continuous Delivery & Integration](https://harness.io)** | AI-powered software delivery platform combining fast CI builds with automated canary/blue-green deployments, continuous verification, feature flags, and cloud cost governance. | **Essentials/Enterprise** usage-based or per-developer licensing (typically starting around ~$15–$25+/developer/month depending on modules) | **Free forever:** **2,000 cloud build credits/month** (~1,000 Linux Small mins), **50 GiB** repo storage, and **50 GB/month** network transfer | **~$250M+** ARR / **$5.5B** valuation |
+| **[CircleCI](https://circleci.com)** | High-speed cloud CI/CD platform known for fine-grained caching, parallelism, Docker/machine executors, reusable configuration Orbs, and fast feedback loops. | **$15/month** (Performance plan, includes 30,000 credits/mo & 5 active users; extra credits $15 per 25,000) | **Free forever:** **30,000 credits/month** (~3,000 Medium Linux mins), up to **5 active users**, 30 concurrent jobs, 1-hr job timeout (400,000 credits/mo for OSS) | **~$55M–$65M** est. ARR / **$1.7B–$2.2B** valuation |
+| **[Buildkite](https://buildkite.com)** | Hybrid CI/CD platform pairing a managed SaaS orchestration control plane with fast, auto-scaling self-hosted build agents running inside your own private infrastructure. | **Pro plan** (~$15–$30/user/month) with usage-based hosted agent minutes | **Free forever:** Up to **5 users**, unlimited self-hosted agents (10 concurrent jobs), **2,000 Linux AMD64 vCPU mins/month** (hosted), **50 GB** artifact storage, and 250k test executions/mo | **~$15M–$20M** est. annual revenue / **$200M+** valuation |
+| **[Travis CI](https://travis-ci.com)** | Cloud-hosted continuous integration service supporting automated builds and multi-runtime test matrices across GitHub, Bitbucket, and GitLab repositories. | **$15/month** (Usage-based plan with ~35,000 Linux credits) or **$78/month** (Unlimited concurrency plan) | **14-day free trial:** **10,000 trial credits** valid for up to 14 days (credit card required; 120-min max per job) | **~$1M–$4M** est. annual revenue (Idera subsidiary) |
 
 
 
