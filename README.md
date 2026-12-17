@@ -1,46 +1,47 @@
-# Awesome-Devops-CI-CD-Platform
+<div align="center">
 
-## Top DevOps & CI/CD Platform Ecosystem
+![Awesome DevOps & CI/CD Platforms](assets/banner.svg)
 
+# 🚀 Awesome DevOps & CI/CD Platforms
 
+<p>
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Devops-CI-CD-Platform/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
+**The Definitive Curated List of DevOps, Continuous Integration (CI), Continuous Delivery (CD), GitOps Engines, Pipeline-as-Code Runners & Build Automation Tools**
 
-*Focused on Continuous Integration, Continuous Delivery, GitOps Engines, Pipeline-as-Code Runners & Build Automation*  
+*Last updated: December 2026*
 
-**Last updated: December 2026**
+</div>
 
+---
 
+This repository tracks the top **SaaS/commercial DevOps platforms** and **open-source CI/CD GitHub projects**. Whether you are evaluating enterprise cloud-native CI/CD tools, Kubernetes-native GitOps controllers, self-hosted pipeline runners, or automated release & dependency tooling, this guide helps DevOps engineers, SREs, platform teams, and developers compare pricing, free tier limits, company scale, and community adoption.
 
-This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **DevOps & CI/CD Platforms**. These tools automate software builds, unit/integration testing, security scanning, container image packaging, multi-environment progressive rollouts, and declarative GitOps deployments across cloud-native, Kubernetes, and hybrid infrastructures.
+> 💡 **Contributions welcome!** Open a Pull Request to add or update entries. Keep descriptions factual and link to official sites or repositories.
 
+---
 
+## 📑 Table of Contents
 
-**Examples** include Oracle Developer Cloud Service, GitHub Actions, GitLab CI/CD, CircleCI, Harness, Buildkite, Azure DevOps, Bitbucket Pipelines, Travis CI, and TeamCity (the category leaders). 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
+---
 
+## 📊 Sector Overview & Market Dynamics
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, Kubernetes-native CI/CD engines, GitOps continuous delivery controllers, programmable pipeline runners, and lightweight self-hosted CI servers — ideal for DevOps engineers, SREs, platform teams, and software developers.
+The global **DevOps & CI/CD tools market** is estimated at **~$15B–$18B+ in 2026**, growing at roughly **18%–22% CAGR** as enterprises standardize on cloud-native delivery, Kubernetes GitOps, and AI-assisted software pipelines. The sector is **moderately concentrated at the top**—with hyperscalers and major platforms (Microsoft/GitHub, GitLab, Atlassian, Oracle) capturing the majority of enterprise spend—while remaining **vibrantly fragmented** in specialized niches like hybrid runners, progressive delivery, and open-source GitOps engines.
 
+---
 
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
 | Product | Description | Starting Paid Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,142 +56,101 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Buildkite](https://buildkite.com)** | Hybrid CI/CD platform pairing a managed SaaS orchestration control plane with fast, auto-scaling self-hosted build agents running inside your own private infrastructure. | **Pro plan** (~$15–$30/user/month) with usage-based hosted agent minutes | **Free forever:** Up to **5 users**, unlimited self-hosted agents (10 concurrent jobs), **2,000 Linux AMD64 vCPU mins/month** (hosted), **50 GB** artifact storage, and 250k test executions/mo | **~$15M–$20M** est. annual revenue / **$200M+** valuation |
 | **[Travis CI](https://travis-ci.com)** | Cloud-hosted continuous integration service supporting automated builds and multi-runtime test matrices across GitHub, Bitbucket, and GitLab repositories. | **$15/month** (Usage-based plan with ~35,000 Linux credits) or **$78/month** (Unlimited concurrency plan) | **14-day free trial:** **10,000 trial credits** valid for up to 14 days (credit card required; 120-min max per job) | **~$1M–$4M** est. annual revenue (Idera subsidiary) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted descending by GitHub stars. Click any star badge to view the repository's stargazers.*
 
-
-
-- **[Jenkins](https://github.com)**  
-
-  Flagship, battle-tested open-source automation server supporting declarative/scripted Pipelines-as-Code (`Jenkinsfile`), distributed build agents, and over 1,800 community plugins.
-
-
-
-- **[Argo CD](https://github.com)**  
-
-  CNCF graduated declarative GitOps continuous delivery tool for Kubernetes that continuously monitors Git repositories and synchronizes desired application state to target clusters.
-
-
-
-- **[Argo Workflows](https://github.com)**  
-
-  CNCF container-native workflow engine for orchestrating parallel CI pipelines, DAG jobs, and ML/data build steps natively on Kubernetes.
-
-
-
-- **[Flux CD](https://github.com)**  
-
-  CNCF graduated, composable GitOps toolkit for Kubernetes automating continuous delivery of manifests, Helm charts, and Kustomize overlays with automated image updates.
-
-
-
-- **[Tekton Pipelines](https://github.com)**  
-
-  Cloud-native, Kubernetes-style open-source CI/CD framework providing standardized Custom Resource Definitions (`Tasks`, `Pipelines`, `PipelineRuns`) for portable software delivery.
-
-
-
-- **[Woodpecker CI](https://github.com)**  
-
-  Simple, lightweight, container-native open-source CI/CD engine (community fork of Drone) executing declarative YAML pipelines triggered by GitHub, GitLab, Forgejo, or Gitea.
-
-
-
-- **[Concourse CI](https://github.com)**  
-
-  Container-based, declarative continuous thing-doer built around immutable resources, jobs, and tasks with visual pipeline graphs and zero hidden server state.
-
-
-
-- **[Dagger](https://github.com)**  
-
-  Programmable open-source CI/CD engine allowing developers to write portable, containerized build, test, and deployment pipelines in Go, Python, or TypeScript that run identically locally and in CI.
-
-
-
-- **[Earthly](https://github.com)**  
-
-  Open-source, repeatable build automation tool combining the best of Dockerfiles and Makefiles to execute containerized, cache-accelerated CI builds anywhere.
-
-
-
-- **[act (`nektos/act`)](https://github.com)**  
-
+- **[act (`nektos/act`)](https://github.com/nektos/act)** [![GitHub stars](https://img.shields.io/github/stars/nektos/act?style=social&color=white)](https://github.com/nektos/act/stargazers)  
   Popular open-source CLI tool that runs GitHub Actions workflows locally using Docker containers for rapid pipeline debugging without pushing commits.
 
+- **[Drone](https://github.com/drone/drone)** [![GitHub stars](https://img.shields.io/github/stars/drone/drone?style=social&color=white)](https://github.com/drone/drone/stargazers)  
+  Container-native, self-service continuous integration platform using simple YAML pipelines where every step executes inside isolated Docker containers.
 
+- **[Jenkins](https://github.com/jenkinsci/jenkins)** [![GitHub stars](https://img.shields.io/github/stars/jenkinsci/jenkins?style=social&color=white)](https://github.com/jenkinsci/jenkins/stargazers)  
+  Flagship, battle-tested open-source automation server supporting declarative/scripted Pipelines-as-Code (`Jenkinsfile`), distributed build agents, and over 1,800 community plugins.
 
-- **[Actions Runner Controller (ARC)](https://github.com)**  
+- **[Argo CD](https://github.com/argoproj/argo-cd)** [![GitHub stars](https://img.shields.io/github/stars/argoproj/argo-cd?style=social&color=white)](https://github.com/argoproj/argo-cd/stargazers)  
+  CNCF graduated declarative GitOps continuous delivery tool for Kubernetes that continuously monitors Git repositories and synchronizes desired application state to target clusters.
 
-  Open-source Kubernetes operator that orchestrates and auto-scales ephemeral, self-hosted GitHub Actions runners based on webhook demand.
+- **[Semantic Release](https://github.com/semantic-release/semantic-release)** [![GitHub stars](https://img.shields.io/github/stars/semantic-release/semantic-release?style=social&color=white)](https://github.com/semantic-release/semantic-release/stargazers)  
+  Fully automated open-source version management and package publishing tool driven by Conventional Commits in CI pipelines.
 
+- **[Renovate](https://github.com/renovatebot/renovate)** [![GitHub stars](https://img.shields.io/github/stars/renovatebot/renovate?style=social&color=white)](https://github.com/renovatebot/renovate/stargazers)  
+  Open-source automated dependency update bot that creates pull requests and triggers CI verification across dozens of package managers.
 
+- **[Argo Workflows](https://github.com/argoproj/argo-workflows)** [![GitHub stars](https://img.shields.io/github/stars/argoproj/argo-workflows?style=social&color=white)](https://github.com/argoproj/argo-workflows/stargazers)  
+  CNCF container-native workflow engine for orchestrating parallel CI pipelines, DAG jobs, and ML/data build steps natively on Kubernetes.
 
-- **[Forgejo Actions & Runner](https://codeberg.org)**  
+- **[Dagger](https://github.com/dagger/dagger)** [![GitHub stars](https://img.shields.io/github/stars/dagger/dagger?style=social&color=white)](https://github.com/dagger/dagger/stargazers)  
+  Programmable open-source CI/CD engine allowing developers to write portable, containerized build, test, and deployment pipelines in Go, Python, or TypeScript that run identically locally and in CI.
 
-  Open-source, self-hosted CI/CD execution engine integrated into Forgejo and Gitea, offering YAML workflow syntax compatible with GitHub Actions.
+- **[GoReleaser](https://github.com/goreleaser/goreleaser)** [![GitHub stars](https://img.shields.io/github/stars/goreleaser/goreleaser?style=social&color=white)](https://github.com/goreleaser/goreleaser/stargazers)  
+  Fast, automated release engineering tool for Go, Rust, Zig, and TypeScript projects that builds binaries, Docker images, and Homebrew/Snap packages in CI.
 
+- **[Kaniko](https://github.com/GoogleContainerTools/kaniko)** [![GitHub stars](https://img.shields.io/github/stars/GoogleContainerTools/kaniko?style=social&color=white)](https://github.com/GoogleContainerTools/kaniko/stargazers)  
+  Open-source daemonless container image builder used inside unprivileged Kubernetes CI/CD pods without mounting Docker sockets.
 
+- **[OneDev](https://github.com/theonedev/onedev)** [![GitHub stars](https://img.shields.io/github/stars/theonedev/onedev?style=social&color=white)](https://github.com/theonedev/onedev/stargazers)  
+  All-in-one self-hosted Git server with a visual CI/CD pipeline editor, build matrix support, and built-in package registries.
 
-- **[GoCD](https://github.com)**  
+- **[Earthly](https://github.com/earthly/earthly)** [![GitHub stars](https://img.shields.io/github/stars/earthly/earthly?style=social&color=white)](https://github.com/earthly/earthly/stargazers)  
+  Open-source, repeatable build automation tool combining the best of Dockerfiles and Makefiles to execute containerized, cache-accelerated CI builds anywhere.
 
-  Open-source continuous delivery server specialized in modeling complex deployment pipelines, value stream maps (VSM), fan-in/fan-out dependencies, and artifact promotion.
-
-
-
-- **[Spinnaker](https://github.com)**  
-
+- **[Spinnaker](https://github.com/spinnaker/spinnaker)** [![GitHub stars](https://img.shields.io/github/stars/spinnaker/spinnaker?style=social&color=white)](https://github.com/spinnaker/spinnaker/stargazers)  
   Multi-cloud open-source continuous delivery platform originally created at Netflix supporting automated canary analysis (Kayenta), blue/green rollouts, and pipeline baking.
 
+- **[Tekton Pipelines](https://github.com/tektoncd/pipeline)** [![GitHub stars](https://img.shields.io/github/stars/tektoncd/pipeline?style=social&color=white)](https://github.com/tektoncd/pipeline/stargazers)  
+  Cloud-native, Kubernetes-style open-source CI/CD framework providing standardized Custom Resource Definitions (`Tasks`, `Pipelines`, `PipelineRuns`) for portable software delivery.
 
+- **[Flux CD](https://github.com/fluxcd/flux2)** [![GitHub stars](https://img.shields.io/github/stars/fluxcd/flux2?style=social&color=white)](https://github.com/fluxcd/flux2/stargazers)  
+  CNCF graduated, composable GitOps toolkit for Kubernetes automating continuous delivery of manifests, Helm charts, and Kustomize overlays with automated image updates.
 
-- **[Zuul CI](https://opendev.org)**  
+- **[Woodpecker CI](https://github.com/woodpecker-ci/woodpecker)** [![GitHub stars](https://img.shields.io/github/stars/woodpecker-ci/woodpecker?style=social&color=white)](https://github.com/woodpecker-ci/woodpecker/stargazers)  
+  Simple, lightweight, container-native open-source CI/CD engine (community fork of Drone) executing declarative YAML pipelines triggered by GitHub, GitLab, Forgejo, or Gitea.
 
-  Enterprise open-source project gating system built for high-velocity repositories featuring speculative merging and cross-repository dependency testing before code lands.
+- **[Concourse CI](https://github.com/concourse/concourse)** [![GitHub stars](https://img.shields.io/github/stars/concourse/concourse?style=social&color=white)](https://github.com/concourse/concourse/stargazers)  
+  Container-based, declarative continuous thing-doer built around immutable resources, jobs, and tasks with visual pipeline graphs and zero hidden server state.
 
+- **[GoCD](https://github.com/gocd/gocd)** [![GitHub stars](https://img.shields.io/github/stars/gocd/gocd?style=social&color=white)](https://github.com/gocd/gocd/stargazers)  
+  Open-source continuous delivery server specialized in modeling complex deployment pipelines, value stream maps (VSM), fan-in/fan-out dependencies, and artifact promotion.
 
+- **[Actions Runner Controller (ARC)](https://github.com/actions/actions-runner-controller)** [![GitHub stars](https://img.shields.io/github/stars/actions/actions-runner-controller?style=social&color=white)](https://github.com/actions/actions-runner-controller/stargazers)  
+  Open-source Kubernetes operator that orchestrates and auto-scales ephemeral, self-hosted GitHub Actions runners based on webhook demand.
 
-- **[Buildbot](https://github.com)**  
-
+- **[Buildbot](https://github.com/buildbot/buildbot)** [![GitHub stars](https://img.shields.io/github/stars/buildbot/buildbot?style=social&color=white)](https://github.com/buildbot/buildbot/stargazers)  
   Flexible, Python-based open-source continuous integration framework enabling teams to programmatically define complex multi-platform build and test topologies.
 
-
-
-- **[Agola](https://github.com)**  
-
-  Modern, cloud-native open-source CI/CD platform featuring declarative Jsonnet/Starlark/YAML workflows, user-direct local runs, and high-availability scaling.
-
-
-
-- **[Vela](https://github.com)**  
-
-  Linux-foundation-friendly open-source Pipeline Automation (CI/CD) framework built on Go and containers, designed for cloud-native microservice delivery.
-
-
-
-- **[Keptn](https://github.com)**  
-
-  CNCF open-source cloud-native application lifecycle orchestration toolkit adding SLO-based quality gates, pre/post-deployment checks, and OpenTelemetry observability to CI/CD.
-
-
-
-- **[werf](https://github.com)**  
-
+- **[werf](https://github.com/werf/werf)** [![GitHub stars](https://img.shields.io/github/stars/werf/werf?style=social&color=white)](https://github.com/werf/werf/stargazers)  
   Open-source GitOps CLI tool uniting Git, Docker/Buildah image building, and Helm deployment into deterministic, converged CI/CD pipelines.
 
+- **[Keptn](https://github.com/keptn/keptn)** [![GitHub stars](https://img.shields.io/github/stars/keptn/keptn?style=social&color=white)](https://github.com/keptn/keptn/stargazers)  
+  CNCF open-source cloud-native application lifecycle orchestration toolkit adding SLO-based quality gates, pre/post-deployment checks, and OpenTelemetry observability to CI/CD.
 
+- **[Agola](https://github.com/agola-io/agola)** [![GitHub stars](https://img.shields.io/github/stars/agola-io/agola?style=social&color=white)](https://github.com/agola-io/agola/stargazers)  
+  Modern, cloud-native open-source CI/CD platform featuring declarative Jsonnet/Starlark/YAML workflows, user-direct local runs, and high-availability scaling.
 
-### Additional Strong Open-Source Options
+- **[Vela](https://github.com/go-vela/server)** [![GitHub stars](https://img.shields.io/github/stars/go-vela/server?style=social&color=white)](https://github.com/go-vela/server/stargazers)  
+  Linux-foundation-friendly open-source Pipeline Automation (CI/CD) framework built on Go and containers, designed for cloud-native microservice delivery.
 
+---
 
+## ⭐ Star History
 
-- **[OneDev](https://github.com)** — All-in-one self-hosted Git server with a visual CI/CD pipeline editor, build matrix support, and built-in package registries.
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Devops-CI-CD-Platform&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Devops-CI-CD-Platform&type=date&legend=top-left)
 
-- **[Laminar](https://github.com)** — Fast, lightweight, zero-bloat open-source CI service for Linux designed around simple shell scripts and minimal resource usage.
+---
 
-- **[Kaniko / Buildah](https://github.com)** — Open-source daemonless container image builders used inside unprivileged Kubernetes CI/CD pods without mounting Docker sockets.
+## 💖 Support
 
-- **[Semantic Release](https://github.com)** — Fully automated open-source version management and package publishing tool driven by Conventional Commits in CI pipelines.
+Thank you for exploring **Awesome DevOps & CI/CD Platforms**! 🙏
 
-- **[Renovate](https://github.com)** — Open-source automated dependency update bot that creates pull requests and triggers CI verification across dozens of package managers.
+If you found this curated list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new tools
+- 📢 **Share** it with your DevOps, SRE, and engineering teams
+
+If you'd like to support ongoing maintenance and research, consider buying me a coffee on GitHub Sponsors:
+
+[![Sponsor ishandutta2007](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ff69b4?style=for-the-badge&logo=github)](https://github.com/sponsors/ishandutta2007)

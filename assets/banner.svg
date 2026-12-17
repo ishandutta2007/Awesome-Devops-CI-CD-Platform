@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1020" />
+      <stop offset="50%" stop-color="#111a33" />
+      <stop offset="100%" stop-color="#0d1326" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.5" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Subtle Animated Ambient Orbs (Background) -->
+  <circle cx="200" cy="80" r="140" fill="url(#orb1)">
+    <animate attributeName="cx" values="200;260;200" dur="10s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="80;110;80" dur="10s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="1000" cy="240" r="160" fill="url(#orb2)">
+    <animate attributeName="cx" values="1000;940;1000" dur="12s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="240;210;240" dur="12s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Animated CI/CD Pipeline Flow Line (Bottom Background) -->
+  <path d="M 100 265 L 1100 265" stroke="#1e293b" stroke-width="3" stroke-linecap="round" />
+  <path d="M 100 265 L 1100 265" stroke="url(#accentGrad)" stroke-width="3" stroke-linecap="round" stroke-dasharray="120 880">
+    <animate attributeName="stroke-dashoffset" from="1000" to="0" dur="4s" repeatCount="indefinite" />
+  </path>
+
+  <!-- Pipeline Stage Nodes -->
+  <g fill="#0f172a" stroke="#38bdf8" stroke-width="2">
+    <circle cx="220" cy="265" r="7" />
+    <circle cx="470" cy="265" r="7" />
+    <circle cx="730" cy="265" r="7" />
+    <circle cx="980" cy="265" r="7" />
+  </g>
+  <g fill="#94a3b8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">
+    <text x="220" y="290">BUILD</text>
+    <text x="470" y="290">TEST</text>
+    <text x="730" y="290">SCAN</text>
+    <text x="980" y="290">DEPLOY</text>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always Crisp & Unobstructed) -->
+  <g text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif">
+    <text x="600" y="130" fill="#f8fafc" font-size="44" font-weight="800" letter-spacing="0.5">
+      Awesome DevOps &amp; CI/CD Platforms
+    </text>
+    <rect x="420" y="148" width="360" height="4" rx="2" fill="url(#accentGrad)" />
+    <text x="600" y="185" fill="#cbd5e1" font-size="20" font-weight="500">
+      Curated SaaS Platforms &amp; Open-Source GitOps / Pipeline Engines
+    </text>
+    <text x="600" y="216" fill="#64748b" font-size="14" font-weight="500">
+      Continuous Integration • Continuous Delivery • Kubernetes GitOps • Build Automation
+    </text>
+  </g>
+</svg>
